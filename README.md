@@ -10,14 +10,11 @@ Plant hobbyists and home gardeners struggle to find reliable local sellers for s
 
 ## Main Features
 
-1. **Quick Deck Builder**
-   Create and organize digital flashcards by subject, with terms, definitions, and practice questions.
+1. **Plant & Supply Marketplace:** Browse and list indoor plants, propagated cuttings, pots, and fertilizers filtered by price, sunlight needs, and location.
 
-2. **Smart Repeat Queue**
-   Rate each card by difficulty so missed or hard concepts reappear more often until you master them.
+2. **Built-In Plant Care Guide:** View essential watering, sunlight, and humidity requirements attached directly to every plant listing.
 
-3. **Timed Practice Quiz**
-   Test your retention against a countdown timer, with instant score feedback and a summary of the items you missed.
+3. **Local Pickup & Swap Finder:** Connect with nearby growers for safe local meetups, plant swaps, or same-day delivery options.
 
 ## Team Members
 
